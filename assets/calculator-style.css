@@ -17,7 +17,7 @@ body {
   height: 100vh;
 }
 
-.hesap-makinesi {
+.calculator {
   background-color: #d3d0d0;
   display: grid;
   padding: 60px 25px;
@@ -36,26 +36,26 @@ input:focus {
   outline: none;
 }
 
-.hesap-makinesi-buttons {
+.calculator-buttons {
   display: flex;
   gap: 30px;
 }
 
-.sayilar {
+.numbers {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
   justify-content: center;
 }
 
-.operatorler {
+.operators {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-.sayilar button,
-.operatorler button {
+.numbers button,
+.operators button {
   width: 80px;
   height: 65px;
   display: flex;
@@ -68,8 +68,8 @@ input:focus {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.sayilar button:hover,
-.operatorler button:hover {
+.numbers button:hover,
+.operators button:hover {
   transform: scale(1.05);
   background-color: #f4f4f4;
 }
@@ -79,7 +79,7 @@ input:focus {
     font-size: 16px;
   }
 
-  .hesap-makinesi {
+  .calculator {
     padding: 40px 20px;
   }
 
@@ -89,20 +89,20 @@ input:focus {
     font-size: 16px;
   }
 
-  .hesap-makinesi-buttons {
+  .calculator-buttons {
     gap: 20px;
   }
 
-  .sayilar {
+  .numbers {
     gap: 8px;
   }
 
-  .operatorler {
+  .operators {
     gap: 8px;
   }
 
-  .sayilar button,
-  .operatorler button {
+  .numbers button,
+  .operators button {
     width: 50px;
     height: 55px;
     border-radius: 8px;
